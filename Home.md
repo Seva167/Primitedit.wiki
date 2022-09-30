@@ -1,2 +1,2 @@
 # Welcome to the Primitedit wiki!
-this needs to be done
+- [Tools](https://github.com/Seva167/Primitedit/wiki/Tools)
